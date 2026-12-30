@@ -1,11 +1,42 @@
-# Python
+# Python bytecode and build output
 __pycache__/
 *.py[cod]
-venv/
-.env
+build/
+dist/
+*.egg-info/
 
-# VS Code
+# Virtual environment (created by uv sync)
+.venv/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code personal settings (shared ones go in .claude/settings.json)
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
 .vscode/
+*.swp
+
+# Scratch space
+.tmp/
+
+# --- This repo's own ---
+
+# Old virtual environment name
+venv/
 
 # K8s / Helm
 *.kubeconfig
@@ -25,6 +56,3 @@ nexmark/target/
 
 # Txt Notes (vs .md official)
 docs/*.txt
-
-# macOS
-.DS_Store

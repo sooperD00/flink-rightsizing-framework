@@ -1,0 +1,9 @@
+
+# <prefix>: <subject>   (aim for 50 characters, never more than 72, no period)
+#
+# <body: why you made the change, wrapped at 72 characters>
+#
+# Prefixes: discover want design formulate test feat refactor verify
+#           methodology fix chore learn
+# Feature work takes the ID as scope: want(F001): <subject>
+# How-to: docs/process/commit-messages.md

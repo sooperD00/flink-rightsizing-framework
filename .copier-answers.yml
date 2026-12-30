@@ -1,0 +1,7 @@
+# Written by copier; `copier update` reads it. Don't edit by hand.
+_commit: v0.2.0
+_src_path: https://github.com/sooperD00/quikstart.git
+description: A systematic approach to Flink cluster cost optimization using Design
+    of Experiments.
+project_name: flink-rightsizing-framework
+visibility: public
