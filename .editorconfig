@@ -1,0 +1,25 @@
+# Shared editor settings: https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# Keep in sync with line-length in pyproject.toml ([tool.ruff])
+[*.py]
+max_line_length = 88
+
+[*.{yml,yaml,json}]
+indent_size = 2
+
+# Two trailing spaces are a line break in Markdown
+[*.md]
+trim_trailing_whitespace = false
+
+# make requires tabs
+[Makefile]
+indent_style = tab
